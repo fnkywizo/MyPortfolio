@@ -7,8 +7,8 @@ type NavItem = { to: string; label: string }
 const primary: NavItem[] = [
   { to: '/', label: 'Home' },
   { to: '/work', label: 'Work' },
+  { to: '/films', label: 'Short Films' },
   { to: '/dump', label: 'Dump' },
-  { to: '/films', label: 'Films' },
 ]
 const secondary: NavItem[] = [
   { to: '/about', label: 'About' },

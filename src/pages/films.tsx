@@ -42,7 +42,7 @@ export default function Films() {
   return (
     <div className="page-enter">
       <PageMeta
-        title="Films — anzhu.mov"
+        title="Short Films — anzhu.mov"
         description={`${site.filmsIntro} Short films, highlights and moving-image work.`}
         path="/films"
         image={films[0]?.poster.full}
@@ -53,13 +53,13 @@ export default function Films() {
           <span className="hover-only">hover to preview, click to watch</span>
           <span className="touch-only">tap to watch</span>
         </p>
-        <h1 className="mt-2 font-serif text-7xl leading-[0.9] md:text-9xl">Films</h1>
+        <h1 className="mt-2 font-serif text-7xl leading-[0.9] md:text-9xl">Short Films</h1>
         <p className="mt-4 max-w-md text-[15px]">{site.filmsIntro}</p>
       </header>
 
       <div ref={ref} className="px-1 sm:px-2">
         {films.length === 0 && <p className="mono gutter py-24 text-mute">No films yet.</p>}
-        <div className="flex flex-col gap-1.5" role="list" aria-label="Films">
+        <div className="flex flex-col gap-1.5" role="list" aria-label="Short films">
           {rows.map((row, ri) => (
             <div key={ri} className="film-row" role="presentation">
               {row.map(({ film, index: i }) => (
