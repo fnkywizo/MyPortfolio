@@ -35,16 +35,16 @@ export function Hero({ onScrollDown }: { onScrollDown: () => void }) {
       </div>
 
       <motion.div style={{ y: titleY }} className="gutter absolute inset-x-0 bottom-0 pb-14 md:pb-16">
-        <h1 className="font-serif leading-[.82] tracking-[-0.03em]">
-          <span className="hero-rise block text-[clamp(5.5rem,24vw,23rem)] text-paper">{h.titleTop}</span>
+        <h1 className="font-serif leading-[.9] tracking-[-0.025em] text-balance">
+          <span className="hero-rise block text-[clamp(3.75rem,13vw,11rem)] text-paper">{h.titleTop}</span>
           <span
-            className="hero-rise hero-outline -mt-[.02em] block pl-[.06em] text-[clamp(2.6rem,10.5vw,10.5rem)] italic md:pl-[1.4em]"
+            className="hero-rise mt-1 block pl-[.08em] text-[clamp(1.5rem,4.2vw,3.5rem)] font-light italic text-paper/80 md:mt-2"
             style={{ animationDelay: '120ms' }}
           >
             {h.titleBottom}
           </span>
         </h1>
-        <p className="mt-6 max-w-md text-[13px] leading-relaxed text-paper/75 md:mt-8">{site.tagline}</p>
+        <p className="mt-5 max-w-sm text-sm leading-relaxed text-paper/70 text-pretty md:mt-6">{site.tagline}</p>
       </motion.div>
 
       <div className="gutter absolute inset-x-0 bottom-0 flex items-end justify-between pb-4 md:pb-5">
