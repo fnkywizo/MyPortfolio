@@ -6,9 +6,9 @@
   --color-mute: #929292;
   --color-line: #2a2a2a;
   --color-accent: #a18b70;
-  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
-  --font-serif: 'Instrument Serif', 'Cormorant Garamond', Georgia, serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-serif: 'Fraunces', Georgia, serif;
+  --font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
@@ -74,6 +74,15 @@ button {
 :focus-visible {
   outline: 1px solid var(--color-accent);
   outline-offset: 3px;
+}
+
+/* Fraunces: lighter weight + soft terminals read more refined at display sizes */
+@layer base {
+  .font-serif {
+    font-weight: 350;
+    font-optical-sizing: auto;
+    font-variation-settings: 'SOFT' 50, 'WONK' 0;
+  }
 }
 
 .gutter {
