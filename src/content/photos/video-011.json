@@ -1,0 +1,16 @@
+{
+  "title": "Soundcheck, moving",
+  "src": "/videos/live-and-loud-film.mp4",
+  "poster": "/images/live-and-loud-film.webp",
+  "mediaType": "video",
+  "alt": "Placeholder video: stylised stage beams in amber and teal over silhouettes",
+  "caption": "Sample clip. Replace with your own footage.",
+  "date": "2026-03-20",
+  "location": "Delhi",
+  "categories": [
+    "music",
+    "events"
+  ],
+  "isDump": false,
+  "isFeatured": false
+}

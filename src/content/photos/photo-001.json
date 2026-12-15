@@ -1,0 +1,15 @@
+{
+  "title": "Soundcheck",
+  "src": "/images/live-and-loud-01.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: stylised stage beams in red and violet over silhouettes",
+  "caption": "Sample frame. Replace with your own photograph.",
+  "date": "2026-03-14",
+  "location": "Delhi",
+  "categories": [
+    "music",
+    "events"
+  ],
+  "isDump": false,
+  "isFeatured": true
+}

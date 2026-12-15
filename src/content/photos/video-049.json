@@ -1,0 +1,16 @@
+{
+  "title": "Night run, moving",
+  "src": "/videos/machines-and-motion-film.mp4",
+  "poster": "/images/machines-and-motion-film.webp",
+  "mediaType": "video",
+  "alt": "Placeholder video: stylised car silhouette with light trails, red tail-lights",
+  "caption": "Sample clip. Replace with your own footage.",
+  "date": "2026-01-21",
+  "location": "Delhi NCR",
+  "categories": [
+    "automotive",
+    "cinema"
+  ],
+  "isDump": false,
+  "isFeatured": false
+}

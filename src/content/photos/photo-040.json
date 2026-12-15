@@ -1,0 +1,15 @@
+{
+  "title": "Tail-lights",
+  "src": "/images/machines-and-motion-01.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: stylised car silhouette with light trails, red tail-lights",
+  "caption": "Sample frame. Replace with your own photograph.",
+  "date": "2026-01-18",
+  "location": "Delhi NCR",
+  "categories": [
+    "automotive",
+    "cinema"
+  ],
+  "isDump": false,
+  "isFeatured": true
+}

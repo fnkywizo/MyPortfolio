@@ -1,0 +1,15 @@
+{
+  "title": "Sunday stalls",
+  "src": "/images/events-and-gatherings-01.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: stylised market stalls with striped awnings in teal and coral",
+  "caption": "Sample frame. Replace with your own photograph.",
+  "date": "2025-11-23",
+  "location": "Delhi",
+  "categories": [
+    "events",
+    "street"
+  ],
+  "isDump": false,
+  "isFeatured": true
+}

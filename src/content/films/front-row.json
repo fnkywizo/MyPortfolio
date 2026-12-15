@@ -1,0 +1,58 @@
+{
+  "title": "Front Row",
+  "date": "2026-03-14",
+  "duration": "0:12",
+  "role": "Direction, camera",
+  "description": "A night of small stages, shot from the barrier. Sample film: replace with your own.",
+  "poster": "/images/film-front-row.webp",
+  "video": "/videos/front-row.mp4",
+  "preview": "/videos/front-row-preview.mp4",
+  "sortOrder": 1,
+  "synopsis": "A night of small stages, shot from the barrier.\n\nThis is sample text for the film page. Write the story of the film here: what it is about, who is in it, why you made it.",
+  "credits": [
+    {
+      "role": "Direction",
+      "name": "Your name"
+    },
+    {
+      "role": "Camera",
+      "name": "Your name"
+    },
+    {
+      "role": "Edit",
+      "name": "Your name"
+    },
+    {
+      "role": "Sound",
+      "name": "Sample credit"
+    }
+  ],
+  "specs": [
+    {
+      "label": "Camera",
+      "value": "Sample camera"
+    },
+    {
+      "label": "Lens",
+      "value": "Sample lens"
+    },
+    {
+      "label": "Format",
+      "value": "16:9, colour"
+    },
+    {
+      "label": "Runtime",
+      "value": "0:12"
+    }
+  ],
+  "process": "This is sample text for the making-of section. Describe the idea, how the shoot went, and what you changed in the edit.\n\nA second paragraph is optional. Leave a blank line between paragraphs.",
+  "stills": [
+    "/images/live-and-loud-01.webp",
+    "/images/live-and-loud-02.webp",
+    "/images/live-and-loud-03.webp"
+  ],
+  "screenings": [
+    "Sample line: Official selection, Some Festival 2026",
+    "Sample line: Featured, Some Magazine"
+  ]
+}

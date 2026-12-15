@@ -1,0 +1,26 @@
+{
+  "title": "Live & Loud",
+  "description": "Concerts, small stages and the first few rows. Sample project: replace with your own frames.",
+  "date": "2026-03-14",
+  "location": "Delhi",
+  "categories": [
+    "music",
+    "events"
+  ],
+  "coverImage": "photo-001",
+  "imageIds": [
+    "photo-001",
+    "photo-002",
+    "photo-003",
+    "photo-004",
+    "photo-005",
+    "photo-006",
+    "photo-007",
+    "photo-008",
+    "photo-009",
+    "photo-010",
+    "video-011"
+  ],
+  "featured": true,
+  "sortOrder": 1
+}

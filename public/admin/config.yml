@@ -1,0 +1,214 @@
+# ---------------------------------------------------------------------------
+# The editor at /admin. Saves straight to your GitHub repo; Vercel then redeploys.
+# ONE THING TO EDIT: the `repo:` line below (your-github-name/your-repo-name).
+# ---------------------------------------------------------------------------
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME
+  branch: main
+  auth_endpoint: api/auth
+
+# Lets you run the editor on your own computer without logging in:
+#   npx decap-server      (in one terminal)      npm run dev      (in another)
+# then open http://localhost:3000/admin
+local_backend: true
+
+publish_mode: simple
+media_folder: public/images
+public_folder: /images
+locale: en
+show_preview_links: false
+logo_url: /favicon.svg
+
+# The built-in preview is an unstyled mock-up, so it is switched off. Check your changes on the live site.
+editor:
+  preview: false
+
+collections:
+  # ------------------------------------------------------------------ PHOTOS
+  - name: photos
+    label: Photographs & films
+    label_singular: Photograph / film
+    description: >-
+      Every photo or film on the site. Add one here, then list it in a project (to show it
+      on Work) or tick "Dump" (to show it on the Dump page). It always appears on Home.
+    folder: src/content/photos
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    slug: "{{year}}{{month}}{{day}}-{{slug}}"
+    summary: "{{title}} · {{location}} · {{date}}"
+    sortable_fields: ["date", "title"]
+    view_filters:
+      - { label: In Dump, field: isDump, pattern: true }
+      - { label: Films, field: mediaType, pattern: video }
+    fields:
+      - { label: Title, name: title, widget: string }
+      - label: Type
+        name: mediaType
+        widget: select
+        options: [{ label: Photograph, value: image }, { label: Film / video, value: video }]
+        default: image
+      - { label: Photograph, name: src, widget: image, required: false, hint: "Upload the photograph. Under 400 KB each is ideal (about 2000 px wide). Leave empty for films." }
+      - label: Video file
+        name: video
+        widget: file
+        required: false
+        media_folder: /public/videos   # the leading / means "from the top of the repo"
+        public_folder: /videos
+        hint: "Films only: an MP4 (H.264). Keep it under 25 MB, or short clips. Larger films are better hosted elsewhere."
+      - { label: Film cover image, name: poster, widget: image, required: false, hint: "Films only: the still shown before it plays." }
+      - { label: Description for screen readers (alt text), name: alt, widget: string, hint: "One plain sentence describing what is in the picture." }
+      - { label: Caption, name: caption, widget: string, required: false, hint: "Optional. Shown in the viewer's details." }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", default: "{{now}}", hint: "Defaults to today. Change it to when the picture was taken." }
+      - { label: Location, name: location, widget: string, required: false }
+      - label: Categories
+        name: categories
+        widget: select
+        multiple: true
+        min: 1
+        hint: "Home keywords: events, people, music, cinema, street, automotive, travel, personal. Dump keywords: people, places, objects, moments."
+        options: [events, people, music, cinema, street, automotive, travel, personal, places, objects, moments, portraits, documentary, experimental]
+      - { label: Show in Dump, name: isDump, widget: boolean, default: false, hint: "On = a casual frame that belongs in the Dump page." }
+      - { label: Featured, name: isFeatured, widget: boolean, default: false, required: false }
+
+  # ---------------------------------------------------------------- PROJECTS
+  - name: projects
+    label: Work projects
+    label_singular: Project
+    description: Each project is one section on the Work page and its own page at /work/<name>.
+    folder: src/content/projects
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    summary: "{{title}} · {{location}} · {{date}}"
+    sortable_fields: ["sortOrder", "date", "title"]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Short description, name: description, widget: text, required: false }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: Location, name: location, widget: string }
+      - label: Categories
+        name: categories
+        widget: select
+        multiple: true
+        min: 1
+        hint: "Work filters: events, music, portraits, documentary, automotive, experimental."
+        options: [events, music, portraits, documentary, automotive, experimental, people, travel, street, cinema]
+      - label: Cover photograph
+        name: coverImage
+        widget: relation
+        collection: photos
+        search_fields: ["title", "location"]
+        value_field: "{{slug}}"
+        display_fields: ["title"]
+        hint: "Must also be in the list below."
+      - label: Photographs in this project, in order
+        name: imageIds
+        widget: relation
+        collection: photos
+        multiple: true
+        min: 1
+        search_fields: ["title", "location"]
+        value_field: "{{slug}}"
+        display_fields: ["title"]
+        hint: "Pick photos and films. Drag to reorder: this is the order on the Work page and the project page."
+      - { label: Position on the Work page, name: sortOrder, widget: number, value_type: int, min: 1, default: 10, hint: "1 shows first. Lower numbers come earlier." }
+      - { label: Featured, name: featured, widget: boolean, default: true, required: false }
+
+  # ------------------------------------------------------------------- FILMS
+  - name: films
+    label: Films
+    label_singular: Film
+    description: >-
+      The Films page. Paste a YouTube or Vimeo link, or upload your own video file.
+      Hovering a tile plays a short silent highlight; clicking plays the whole film.
+    folder: src/content/films
+    extension: json
+    format: json
+    create: true
+    identifier_field: title
+    slug: "{{slug}}"
+    summary: "{{title}} · {{duration}} · {{date}}"
+    sortable_fields: ["sortOrder", "date", "title"]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: YouTube or Vimeo link, name: url, widget: string, required: false, hint: "Paste the normal share link, e.g. https://www.youtube.com/watch?v=... or https://youtu.be/... or https://vimeo.com/... The film plays on this site." }
+      - label: Or upload a video file
+        name: video
+        widget: file
+        required: false
+        media_folder: /public/videos
+        public_folder: /videos
+        hint: "Only if there is no link above. An MP4 (H.264), ideally under 25 MB."
+      - label: Hover highlight file (optional)
+        name: preview
+        widget: file
+        required: false
+        media_folder: /public/videos
+        public_folder: /videos
+        hint: "A short silent MP4 of 5 to 10 seconds, under 2 MB, that loops while the tile is hovered. Best quality and speed. If you skip it, the site plays the stretch of the film set below."
+      - { label: Highlight starts at (seconds), name: previewStart, widget: number, value_type: int, min: 0, default: 0, required: false }
+      - { label: Highlight ends at (seconds), name: previewEnd, widget: number, value_type: int, min: 1, default: 8, required: false, hint: "Keep it 5 to 10 seconds after the start." }
+      - { label: Poster image, name: poster, widget: image, required: false, hint: "The still shown before hover. Required for Vimeo and uploaded files. YouTube links get their own if you leave this empty." }
+      - { label: Date, name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", default: "{{now}}" }
+      - { label: Length, name: duration, widget: string, required: false, hint: "For example 3:42" }
+      - { label: Your role, name: role, widget: string, required: false, hint: "For example Direction, camera, edit" }
+      - { label: Location, name: location, widget: string, required: false }
+      - { label: Short description, name: description, widget: text, required: false, hint: "One or two lines. Shows under the video and on the film page." }
+      # ---- The film page template. Everything below sits under the video, faded until the visitor scrolls. Leave any part empty and it is simply not shown.
+      - { label: Synopsis, name: synopsis, widget: text, required: false, hint: "The story of the film. Leave a blank line between paragraphs." }
+      - label: Credits
+        name: credits
+        widget: list
+        required: false
+        summary: "{{fields.role}}: {{fields.name}}"
+        fields:
+          - { label: Role, name: role, widget: string, hint: "For example Director, Camera, Edit, Sound" }
+          - { label: Name, name: name, widget: string }
+      - label: Details
+        name: specs
+        widget: list
+        required: false
+        summary: "{{fields.label}}: {{fields.value}}"
+        hint: "Small facts such as Camera, Lens, Format, Software, Runtime."
+        fields:
+          - { label: Label, name: label, widget: string }
+          - { label: Value, name: value, widget: string }
+      - { label: Making of / process, name: process, widget: text, required: false, hint: "How it was made: idea, shoot, edit. Blank line between paragraphs." }
+      - { label: Stills and behind the scenes, name: stills, widget: list, required: false, field: { label: Image, name: image, widget: image } }
+      - { label: Screenings and press, name: screenings, widget: list, required: false, hint: "One line each, e.g. Official selection, Some Festival 2026", field: { label: Line, name: line, widget: string } }
+      - { label: Position on the Films page, name: sortOrder, widget: number, value_type: int, min: 1, default: 10, hint: "1 shows first." }
+
+  # ---------------------------------------------------------------- SETTINGS
+  - name: settings
+    label: Site text & contact
+    files:
+      - name: site
+        label: Words, About page & contact details
+        file: src/content/site.json
+        format: json
+        fields:
+          - { label: Home intro line, name: tagline, widget: string }
+          - { label: Home second line, name: subline, widget: string }
+          - { label: Hero photo (a photo of you), name: heroImage, widget: image, hint: "Portrait or landscape both work. Keep your face away from the bottom-left, where the big title sits." }
+          - { label: Hero photo description (alt text), name: heroAlt, widget: string }
+          - { label: Hero photo focus, name: heroFocus, widget: string, hint: "Which part stays in view when cropped, as 'x% y%'. 50% 25% keeps the upper middle. Try 50% 10% for a face near the top." }
+          - { label: Hero big title (top line), name: heroTitleTop, widget: string }
+          - { label: Hero big title (outlined line), name: heroTitleBottom, widget: string }
+          - { label: Hero small label (left), name: heroLabelLeft, widget: string }
+          - { label: Hero small label (right), name: heroLabelRight, widget: string }
+          - { label: Hero photo credit/caption, name: heroCaption, widget: string, required: false }
+          - { label: Work page intro, name: workIntro, widget: string }
+          - { label: Dump page intro, name: dumpIntro, widget: string }
+          - { label: Films page intro, name: filmsIntro, widget: string }
+          - { label: Contact page intro, name: contactIntro, widget: string }
+          - { label: Email address, name: email, widget: string }
+          - { label: Instagram link, name: instagram, widget: string, hint: "The full address, e.g. https://www.instagram.com/yourname/" }
+          - { label: About portrait, name: aboutPortrait, widget: image }
+          - { label: About portrait description (alt text), name: aboutPortraitAlt, widget: string }
+          - { label: About paragraphs, name: aboutParagraphs, widget: list, field: { label: Paragraph, name: paragraph, widget: text } }
+          - { label: Areas of interest, name: interests, widget: list, field: { label: Interest, name: interest, widget: string } }

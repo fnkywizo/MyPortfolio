@@ -1,0 +1,25 @@
+{
+  "title": "Machines & Motion",
+  "description": "Automotive stills and motion experiments. Sample project: replace with your own frames.",
+  "date": "2026-01-18",
+  "location": "Delhi NCR",
+  "categories": [
+    "automotive",
+    "cinema"
+  ],
+  "coverImage": "photo-040",
+  "imageIds": [
+    "photo-040",
+    "photo-041",
+    "photo-042",
+    "photo-043",
+    "photo-044",
+    "photo-045",
+    "photo-046",
+    "photo-047",
+    "photo-048",
+    "video-049"
+  ],
+  "featured": true,
+  "sortOrder": 5
+}

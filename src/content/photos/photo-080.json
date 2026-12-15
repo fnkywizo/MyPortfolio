@@ -1,0 +1,17 @@
+{
+  "title": "Umbrella weather",
+  "src": "/images/dump-22.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: stylised night street with neon signs, sodium",
+  "caption": "Noticed on the way back.",
+  "date": "2025-11-02",
+  "location": "Udaipur",
+  "categories": [
+    "moments",
+    "street",
+    "places",
+    "personal"
+  ],
+  "isDump": true,
+  "isFeatured": false
+}

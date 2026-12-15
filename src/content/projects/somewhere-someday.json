@@ -1,0 +1,25 @@
+{
+  "title": "Somewhere, Someday",
+  "description": "Travel, documentary and everyday life, one place at a time. Sample project: replace with your own frames.",
+  "date": "2024-10-05",
+  "location": "India",
+  "categories": [
+    "travel",
+    "documentary"
+  ],
+  "coverImage": "photo-030",
+  "imageIds": [
+    "photo-030",
+    "photo-031",
+    "photo-032",
+    "photo-033",
+    "photo-034",
+    "photo-035",
+    "photo-036",
+    "photo-037",
+    "photo-038",
+    "photo-039"
+  ],
+  "featured": true,
+  "sortOrder": 4
+}

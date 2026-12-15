@@ -1,0 +1,31 @@
+{
+  "tagline": "Photography, motion & everything in between.",
+  "subline": "A visual journal of places, people, events and fleeting moments.",
+  "heroImage": "/images/about-portrait.webp",
+  "heroAlt": "Placeholder portrait — replace with a photo of yourself",
+  "heroFocus": "50% 25%",
+  "heroTitleTop": "Anshu",
+  "heroTitleBottom": "Stills & Motion",
+  "heroLabelLeft": "Photographer / Filmmaker",
+  "heroLabelRight": "Delhi, India",
+  "heroCaption": "Placeholder portrait",
+  "email": "hello@anzhu.mov",
+  "instagram": "https://www.instagram.com/",
+  "workIntro": "Selected events, stories and visual explorations.",
+  "dumpIntro": "Everything else. Nothing in particular.",
+  "filmsIntro": "Moving pictures, short and long.",
+  "contactIntro": "For projects, collaborations, conversations, or anything interesting.",
+  "aboutPortrait": "/images/about-portrait.webp",
+  "aboutPortraitAlt": "Placeholder portrait silhouette",
+  "aboutParagraphs": [
+    "I'm Anshu — a photographer and visual creative interested in people, places, movement, and the little moments that make a story.",
+    "This is an archive of things I've seen, made, experienced, and occasionally managed to capture."
+  ],
+  "interests": [
+    "Photography",
+    "Motion",
+    "Visual storytelling",
+    "Creative direction",
+    "Documentary"
+  ]
+}

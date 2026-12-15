@@ -1,0 +1,16 @@
+{
+  "title": "Signal drift, moving",
+  "src": "/videos/visual-experiments-film.mp4",
+  "poster": "/images/visual-experiments-film.webp",
+  "mediaType": "video",
+  "alt": "Placeholder video: interference rings and glitch bands, generated pattern",
+  "caption": "Sample clip. Replace with your own footage.",
+  "date": "2026-06-09",
+  "location": "Studio",
+  "categories": [
+    "experimental",
+    "cinema"
+  ],
+  "isDump": false,
+  "isFeatured": false
+}

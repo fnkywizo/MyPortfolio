@@ -1,0 +1,24 @@
+{
+  "title": "Events & Gatherings",
+  "description": "Flea markets, festivals and community afternoons. Sample project: replace with your own frames.",
+  "date": "2025-11-23",
+  "location": "Delhi",
+  "categories": [
+    "events",
+    "street"
+  ],
+  "coverImage": "photo-021",
+  "imageIds": [
+    "photo-021",
+    "photo-022",
+    "photo-023",
+    "photo-024",
+    "photo-025",
+    "photo-026",
+    "photo-027",
+    "photo-028",
+    "photo-029"
+  ],
+  "featured": true,
+  "sortOrder": 3
+}

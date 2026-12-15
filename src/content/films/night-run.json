@@ -1,0 +1,36 @@
+{
+  "title": "Night Run",
+  "date": "2026-01-18",
+  "duration": "0:12",
+  "role": "Camera, edit",
+  "description": "Tail-lights and wet tarmac after midnight. Sample film: replace with your own.",
+  "poster": "/images/film-night-run.webp",
+  "video": "/videos/night-run.mp4",
+  "preview": "/videos/night-run-preview.mp4",
+  "sortOrder": 2,
+  "synopsis": "Sample synopsis for Night Run. Replace with your own words.",
+  "credits": [
+    {
+      "role": "Direction",
+      "name": "Your name"
+    },
+    {
+      "role": "Camera",
+      "name": "Your name"
+    }
+  ],
+  "specs": [
+    {
+      "label": "Camera",
+      "value": "Sample camera"
+    },
+    {
+      "label": "Runtime",
+      "value": "0:12"
+    }
+  ],
+  "stills": [
+    "/images/machines-and-motion-01.webp",
+    "/images/machines-and-motion-02.webp"
+  ]
+}

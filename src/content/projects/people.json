@@ -1,0 +1,24 @@
+{
+  "title": "People",
+  "description": "Portraits, candid moments and personalities. Sample project: replace with your own frames.",
+  "date": "2025-09-02",
+  "location": "Various",
+  "categories": [
+    "people",
+    "portraits"
+  ],
+  "coverImage": "photo-012",
+  "imageIds": [
+    "photo-012",
+    "photo-013",
+    "photo-014",
+    "photo-015",
+    "photo-016",
+    "photo-017",
+    "photo-018",
+    "photo-019",
+    "photo-020"
+  ],
+  "featured": true,
+  "sortOrder": 2
+}

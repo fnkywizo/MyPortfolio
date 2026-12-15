@@ -1,0 +1,16 @@
+{
+  "title": "Letterbox",
+  "src": "/images/dump-06.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: letterboxed dusk scene with an anamorphic flare, teal and orange",
+  "caption": "Unfinished idea.",
+  "date": "2025-07-11",
+  "location": "Rishikesh",
+  "categories": [
+    "moments",
+    "cinema",
+    "personal"
+  ],
+  "isDump": true,
+  "isFeatured": false
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Corner vendor",
+  "src": "/images/dump-08.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: stylised market stalls with striped awnings in teal and coral",
+  "caption": "Film frame.",
+  "date": "2024-07-14",
+  "location": "Manali",
+  "categories": [
+    "places",
+    "street",
+    "personal",
+    "events"
+  ],
+  "isDump": true,
+  "isFeatured": false
+}

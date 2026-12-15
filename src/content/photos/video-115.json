@@ -1,0 +1,17 @@
+{
+  "title": "Slow zoom",
+  "src": "/videos/dump-film.mp4",
+  "poster": "/images/dump-film.webp",
+  "mediaType": "video",
+  "alt": "Placeholder video: letterboxed dusk scene with an anamorphic flare, magenta dusk",
+  "caption": "Sample clip. Replace with your own footage.",
+  "date": "2026-08-11",
+  "location": "Delhi",
+  "categories": [
+    "moments",
+    "cinema",
+    "personal"
+  ],
+  "isDump": true,
+  "isFeatured": false
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Slow Zoom",
+  "date": "2026-08-11",
+  "duration": "0:12",
+  "role": "Camera",
+  "description": "One scene, one slow push. Sample film: replace with your own.",
+  "poster": "/images/film-slow-zoom.webp",
+  "video": "/videos/slow-zoom.mp4",
+  "preview": "/videos/slow-zoom-preview.mp4",
+  "sortOrder": 4,
+  "synopsis": "Sample synopsis. Replace with your own words, or delete this field to show only the short description."
+}

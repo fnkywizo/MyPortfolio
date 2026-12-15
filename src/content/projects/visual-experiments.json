@@ -1,0 +1,24 @@
+{
+  "title": "Visual Experiments",
+  "description": "Stills and experimental frames that did not fit anywhere else. Sample project: replace with your own frames.",
+  "date": "2026-06-09",
+  "location": "Studio",
+  "categories": [
+    "experimental",
+    "cinema"
+  ],
+  "coverImage": "photo-050",
+  "imageIds": [
+    "photo-050",
+    "photo-051",
+    "photo-052",
+    "photo-053",
+    "photo-054",
+    "photo-055",
+    "photo-056",
+    "photo-057",
+    "video-058"
+  ],
+  "featured": true,
+  "sortOrder": 6
+}

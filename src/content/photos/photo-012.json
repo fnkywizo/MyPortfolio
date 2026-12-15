@@ -1,0 +1,15 @@
+{
+  "title": "Rim light",
+  "src": "/images/people-01.webp",
+  "mediaType": "image",
+  "alt": "Placeholder frame: abstract backlit silhouette of a head and shoulders, warm amber light",
+  "caption": "Sample frame. Replace with your own photograph.",
+  "date": "2025-09-02",
+  "location": "Delhi",
+  "categories": [
+    "people",
+    "portraits"
+  ],
+  "isDump": false,
+  "isFeatured": true
+}
